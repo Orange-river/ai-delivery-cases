@@ -5,11 +5,11 @@
 ## 内容
 
 - 行业判断：通用助手、Agent 平台、垂直业务系统与 GEO 内容基础设施的价值与边界。
-- 案例库：汽车零部件制造、第三方工程检测、两则 GEO 运营案例。
+- 案例库（10 个正式案例）：汽车零部件制造、风电紧固件图纸与工序卡、第三方工程检测、咖啡品牌经营数据大脑、AI 主题会员空间、统一 AI 接口管理平台、产业园区管理 Agent、融资服务多智能体，以及两则 GEO 运营案例。
 - 场景实践：珠宝零售、宠物智能用品门店、园区物业安全、电商内容生产与企业销售赋能。
 - 案例与场景详情：背景、时间、范围、结果与关键指标，每张卡片均可直接跳转。
 - 交付方法：仅展示高层原则，不公开字段级规则、客户业务数据或核心实施细节。
-- 能力图谱：点击案例节点可直达对应详情。
+- 能力图谱：能力节点按固定顺序排列，案例节点与连线由每个案例的 `capabilities` 标签自动生成，新增案例无需改图谱；悬停高亮关联关系，点击案例节点直达详情。
 
 ## 技术与结构
 
@@ -17,7 +17,7 @@
 
 ```text
 index.html
-├── 数据层：CASES / FIELD_NOTES / PRODUCT_TYPES / PRINCIPLES / METHOD_STEPS / GRAPH
+├── 数据层：CASES / FIELD_NOTES / PRODUCT_TYPES / PRINCIPLES / METHOD_STEPS / CAPABILITY_ORDER
 ├── 视图层：首页、行业判断、案例库、场景实践、共用详情组件、方法、图谱
 └── 路由与交互层：hash 路由、搜索、行业筛选、图谱跳转
 ```
@@ -36,8 +36,8 @@ python3 -m http.server 8080
 
 ## 部署
 
-- 公网访问：EdgeOne Pages / Makers。
-- 源码托管：GitHub。
+- 公网访问：GitHub Pages（https://orange-river.github.io/ai-delivery-cases/）。
+- 源码托管：GitHub（Orange-river/ai-delivery-cases 与 Orange-river/Orange-river.github.io 的 ai-delivery-cases/ 子目录保持同一份文件）。
 - 妙搭为独立实现，与本静态网页分别维护。
 
 ## 内容边界
